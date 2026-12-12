@@ -8309,5 +8309,29 @@
       "fuel-oil-6": 167.94,
       "fuel-oil-1s": 208.17
     }
+  },
+  {
+    "weekId": "2026-W50",
+    "year": 2026,
+    "weekNumber": 50,
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-18",
+    "dateLabel": "12 al 18 de diciembre de 2026",
+    "shortDateLabel": "12-18 DIC",
+    "announcementDate": "2026-12-11",
+    "source": "Nota de Prensa Oficial MICM",
+    "officialBulletinUrl": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-4/",
+    "prices": {
+      "gasolina-premium": 362.1,
+      "gasolina-regular": 317.5,
+      "gasoil-optimo": 322.1,
+      "gasoil-regular": 270.8,
+      "glp": 135.2,
+      "gas-natural": 43.97,
+      "avtur": 260.78,
+      "kerosene": 297.1,
+      "fuel-oil-6": 167.82,
+      "fuel-oil-1s": 208.45
+    }
   }
 ]
